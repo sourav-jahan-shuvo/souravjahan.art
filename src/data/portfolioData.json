@@ -1,0 +1,504 @@
+{
+  "artist": {
+    "name": "Sourav Jahan Shuvo",
+    "bengaliName": "সৌরভ জাহান শুভ",
+    "tagline": "Artist | Actor | Filmmaker",
+    "subtitle": "Exploring stories through performance, theatre, and cinema.",
+    "about": {
+      "lead": "I am an artist, actor, and filmmaker drawn to the art of storytelling.",
+      "paragraphs": [
+        "With a background in Philosophy and a foundation in theatre, I explore the complexities of human experience through performance and cinema.",
+        "From the stage to the screen, I seek to tell stories that move people, challenge perspectives, and reveal the extraordinary within the ordinary."
+      ],
+      "quote": "Cinema is more than an art form — it is a way of seeing, feeling, and understanding the world."
+    },
+    "heroImage": "asset/Homepage_Portrait.jpg.jpeg",
+    "heroImageAlt": "Sourav Jahan Shuvo - Artist, Actor, Filmmaker",
+    "quickNav": [
+      {
+        "id": "profile",
+        "label": "Casting Profile",
+        "num": "01"
+      },
+      {
+        "id": "theatre",
+        "label": "Theatre & Acting",
+        "num": "02"
+      },
+      {
+        "id": "filmmaking",
+        "label": "Filmmaking",
+        "num": "03"
+      },
+      {
+        "id": "workshops",
+        "label": "Training & Workshops",
+        "num": "04"
+      },
+      {
+        "id": "projects",
+        "label": "Independent Film & Visual Projects",
+        "num": "05"
+      }
+    ]
+  },
+  "castingProfile": {
+    "headline": "In frame.",
+    "description": "Current reference portraits and physical details for casting directors, filmmakers, and creative collaborations.",
+    "portraits": [
+      {
+        "id": "headshot",
+        "title": "Headshot",
+        "file": "asset/Headshot.jpg.jpeg",
+        "alt": "Sourav Jahan Shuvo - Headshot"
+      },
+      {
+        "id": "left-profile",
+        "title": "Left Profile",
+        "file": "asset/Left_Profile.jpg.jpeg",
+        "alt": "Sourav Jahan Shuvo - Left Profile"
+      },
+      {
+        "id": "right-profile",
+        "title": "Right Profile",
+        "file": "asset/Right_Profile.jpg.jpeg",
+        "alt": "Sourav Jahan Shuvo - Right Profile"
+      },
+      {
+        "id": "traditional-look",
+        "title": "Traditional Look",
+        "file": "asset/Traditional_Look.jpg.jpeg",
+        "alt": "Sourav Jahan Shuvo - Traditional Look"
+      },
+      {
+        "id": "cinematic-portrait",
+        "title": "Cinematic Portrait",
+        "file": "asset/Cinematic_Portrait.jpg.jpeg",
+        "alt": "Sourav Jahan Shuvo - Cinematic Portrait"
+      }
+    ],
+    "artistDetails": [
+      {
+        "label": "Full Name",
+        "value": "Sourav Jahan Shuvo"
+      },
+      {
+        "label": "Date of Birth",
+        "value": "31 December 2003"
+      },
+      {
+        "label": "Acting Age Range",
+        "value": "18–30"
+      },
+      {
+        "label": "Height",
+        "value": "5' 10\""
+      },
+      {
+        "label": "Base / Location",
+        "value": "Dhaka & Chattogram, Bangladesh"
+      },
+      {
+        "label": "Nationality",
+        "value": "Bangladeshi"
+      },
+      {
+        "label": "Languages",
+        "value": "Bangla · English · Hindi"
+      },
+      {
+        "label": "Education",
+        "value": "BA (Honours) in Philosophy — University of Chittagong"
+      },
+      {
+        "label": "Acting Experience",
+        "value": "Theatre · Film · Acting Workshops"
+      }
+    ],
+    "physicalAppearance": [
+      {
+        "label": "Skin Tone",
+        "value": "Fair"
+      },
+      {
+        "label": "Hair",
+        "value": "Black"
+      },
+      {
+        "label": "Eyes",
+        "value": "Black"
+      },
+      {
+        "label": "Height",
+        "value": "5' 10\" (178 cm)"
+      }
+    ],
+    "skills": {
+      "actingAndVocal": ["Voice Modulation", "Recitation", "Dance"],
+      "creativeAndTechnical": ["Photography", "Cinematography", "Editing", "Scriptwriting"],
+      "otherSkills": ["Guitar", "Football", "Swimming", "Driving"]
+    },
+    "leadership": [
+      {
+        "role": "Executive Committee Member",
+        "organization": "Bangladesh Federation of Film Societies (BFFS)",
+        "badge": "National"
+      },
+      {
+        "role": "General Secretary",
+        "organization": "Chittagong University Film Society (CUFS)",
+        "badge": "Leadership"
+      },
+      {
+        "role": "Joint Member Secretary",
+        "organization": "Chittagong University Theatre Club (CUTC)",
+        "badge": "Leadership"
+      },
+      {
+        "role": "Former Organizing Secretary",
+        "organization": "Angon, University of Chittagong",
+        "badge": "Organization"
+      },
+      {
+        "role": "Former Senior Executive - Event Management",
+        "organization": "Chittagong University Band Society (CUBS)",
+        "badge": "Management"
+      }
+    ]
+  },
+  "theatreExperience": {
+    "eyebrow": "Stage Performance / Active",
+    "title": "Theatre Experience",
+    "subtitle": "Character embodiment, absurdism, and social reality explored across university & national stage productions.",
+    "stats": [
+      {
+        "label": "Featured Productions",
+        "value": "03"
+      },
+      {
+        "label": "Major Roles",
+        "value": "03"
+      },
+      {
+        "label": "Total Staged Shows",
+        "value": "07+"
+      },
+      {
+        "label": "Primary Stages",
+        "value": "Shilpakala & Open Stage"
+      }
+    ],
+    "productions": [
+      {
+        "id": "trishnay",
+        "title": "Trishnay: The Survival",
+        "bengaliTitle": "তৃষ্ণায়: দ্য সারভাইভাল",
+        "character": "Donkey",
+        "playwright": "Sayeed Ahmed",
+        "image": "asset/PhotoCollage_1791483969720.jpg.jpeg",
+        "tagline": "Reimagining traditional folk narrative through existentialism and absurdism.",
+        "summary": "Performed as the character “Donkey” in Trishnay: The Survival, a theatrical adaptation of Sayeed Ahmed’s work that reimagines a traditional folk narrative through the perspectives of existentialism and absurdism.",
+        "fullDescription": "The play explores the crises arising from the fundamental conditions of human existence and examines the human state amid a world shaped by unfulfilled aspirations, uncertainty, and the absurdity of existence.\n\nThe production was staged twice. The first performance took place at the Zia Haider Studio, Department of Theatre, University of Chittagong, as part of the 3rd Year Directing Examination 2026. It was later performed at Chittagong Shilpakala Academy as part of Agamir Mancha: Zia Haider Natyamela 2026, organized by the Department of Theatre, University of Chittagong.\n\nPerforming the role on both occasions was a deeply rewarding experience that allowed me to further explore character embodiment, stage presence, and the expressive possibilities of theatre. It also contributed significantly to my growth and understanding as a theatre performer.",
+        "shows": [
+          {
+            "event": "3rd Year Directing Examination 2026",
+            "venue": "Zia Haider Studio, Department of Theatre, University of Chittagong",
+            "year": "2026"
+          },
+          {
+            "event": "Agamir Mancha: Zia Haider Natyamela 2026",
+            "venue": "Chittagong Shilpakala Academy",
+            "year": "2026"
+          }
+        ],
+        "themes": ["Existentialism", "Absurdism", "Folk Narrative", "Physical Theatre"]
+      },
+      {
+        "id": "na-moroder-kabbo",
+        "title": "Na-Moroder Kabbo",
+        "bengaliTitle": "না-মরদের কাব্য",
+        "character": "Shabana — Leader of the Hijra Community",
+        "playwright": "Dr. Rahman Nasir Uddin",
+        "theatreGroup": "Angon, University of Chittagong",
+        "image": "asset/PhotoCollage_1791484293874.jpg.jpeg",
+        "tagline": "Challenging social exclusion, dignity, and the true meaning of moral courage.",
+        "summary": "Performed as Shabana, the leader of the Hijra community, in Na-Moroder Kabbo, a socially conscious play written and directed by Dr. Rahman Nasir Uddin.",
+        "fullDescription": "The play focuses on the everyday lives and struggles of the Hijra community, exploring the discrimination, humiliation, deprivation, and social exclusion they experience. While the community received official recognition as a third gender in Bangladesh in 2013, the play reflects on the continuing challenges surrounding social acceptance, dignity, equal opportunities, and the right to live with the same rights and privileges as other members of society.\n\nAt its core, Na-Moroder Kabbo challenges conventional notions of the word “Morod” (man). Rather than referring simply to masculinity, the term represents a person who possesses sensitivity, responsibility, moral courage, and the conscience to distinguish right from wrong and stand against injustice.\n\nI performed in the 3rd and 4th shows, staged at the Open Stage of the University of Chittagong on 18 February 2024 and at the District Shilpakala Academy, Chattogram on 10 March 2024.",
+        "shows": [
+          {
+            "event": "3rd Show",
+            "venue": "Open Stage, University of Chittagong",
+            "year": "18 February 2024"
+          },
+          {
+            "event": "4th Show",
+            "venue": "District Shilpakala Academy, Chattogram",
+            "year": "10 March 2024"
+          }
+        ],
+        "themes": [
+          "Third Gender Rights",
+          "Social Justice",
+          "Moral Courage",
+          "Anthropological Theatre"
+        ]
+      },
+      {
+        "id": "batiler-ghorbosoti",
+        "title": "Batiler Ghorbosoti",
+        "bengaliTitle": "বাতিলের ঘরবসতি",
+        "character": "Kashem — A Beggar with One Leg",
+        "playwright": "Dr. Rahman Nasir Uddin",
+        "theatreGroup": "Angon, University of Chittagong",
+        "image": "asset/PhotoCollage_1791484131809.jpg.jpeg",
+        "tagline": "Portraying the struggles and inequalities of marginalized lives.",
+        "summary": "Performed as Kashem, a beggar living with the loss of one leg, in Batiler Ghorbosoti, a socially conscious production by Angon, University of Chittagong.",
+        "fullDescription": "Written & Directed by Dr. Rahman Nasir Uddin, the play explores the realities of class inequality and social disparity, portraying the struggles, hardships, and everyday lives of people belonging to the lower socioeconomic sections of society. Through its characters and narrative, the production draws attention to the unequal conditions that shape the lives of marginalized communities.\n\nI performed in the 4th, 5th, and 6th shows of the production:\n- 16 March 2023 — Open Stage, University of Chittagong\n- 30 May 2023 — District Shilpakala Academy, Chattogram\n- 23 February 2025 — Open Stage, University of Chittagong\n\nPerforming the character across three different productions gave me the opportunity to further explore physical characterization, vulnerability, and the portrayal of marginalized lives through theatre.",
+        "shows": [
+          {
+            "event": "4th Show",
+            "venue": "Open Stage, University of Chittagong",
+            "year": "16 March 2023"
+          },
+          {
+            "event": "5th Show",
+            "venue": "District Shilpakala Academy, Chattogram",
+            "year": "30 May 2023"
+          },
+          {
+            "event": "6th Show",
+            "venue": "Open Stage, University of Chittagong",
+            "year": "23 February 2025"
+          }
+        ],
+        "themes": [
+          "Class Inequality",
+          "Physical Disability Characterization",
+          "Vulnerability",
+          "Social Disparity"
+        ]
+      }
+    ]
+  },
+  "filmmaking": {
+    "eyebrow": "Cinema / Feature Production",
+    "title": "Filmmaking Experience",
+    "featured": {
+      "title": "Hawai Siri (Flying Stair)",
+      "bengaliTitle": "হাওয়াই সিঁড়ি",
+      "role": "Assistant Director",
+      "format": "Government Grant Feature Film",
+      "image": "asset/PhotoCollage_1791487497992.jpg",
+      "badge": "Govt Grant Feature Film",
+      "synopsis": "The film portrays the struggles, aspirations, and journey toward fulfilling the dreams of two children growing up in a coastal community. Through their lives and experiences, the film explores the far-reaching impact of climate change on people and communities across different environments, from coastal regions to urban areas.",
+      "fullDescription": "Worked as an Assistant Director on Hawai Siri (Flying Stair), a feature film supported by a grant from the Government of Bangladesh.\n\nThe film portrays the struggles, aspirations, and journey toward fulfilling the dreams of two children growing up in a coastal community. Through their lives and experiences, the film explores the far-reaching impact of climate change on people and communities across different environments, from coastal regions to urban areas.\n\nThe film is directed by Sumsuddin Ahmed Shiblu, with Uttam Guha as Art Director and Sumon Sarker as Cinematographer. The background score is composed by Ruslan Rehman.\n\nWorking on this project has provided me with the invaluable opportunity to learn directly from experienced and accomplished professionals in the Bangladeshi film industry. The filmmaking process has given me meaningful hands-on experience and a deeper understanding of film direction, production, visual storytelling, and the collaborative nature of cinema.\n\nThis project has been an important milestone in my journey as an aspiring filmmaker.",
+      "credits": [
+        {
+          "role": "Director",
+          "name": "Sumsuddin Ahmed Shiblu"
+        },
+        {
+          "role": "Art Director",
+          "name": "Uttam Guha"
+        },
+        {
+          "role": "Cinematographer",
+          "name": "Sumon Sarker"
+        },
+        {
+          "role": "Background Score",
+          "name": "Ruslan Rehman"
+        },
+        {
+          "role": "Assistant Director",
+          "name": "Sourav Jahan Shuvo"
+        }
+      ],
+      "takeaways": [
+        "Hands-on experience in feature film direction & set operations",
+        "Direct mentorship under veteran Bangladeshi cinema masters",
+        "Deep exploration of climate impact & community narratives",
+        "Production management, mise-en-scène & visual pacing"
+      ]
+    }
+  },
+  "workshopsAndTraining": {
+    "eyebrow": "Masterclasses & Pedagogy",
+    "title": "Training & Workshops",
+    "image": "asset/PhotoCollage_1791490122530.jpg",
+    "intro": "I have participated in several acting workshops organized by Khyapate and university cultural institutions as part of my ongoing training and development as an actor. These workshops have introduced me to diverse approaches to actor preparation, improvisation, storytelling, characterization, and theatre practices.",
+    "workshops": [
+      {
+        "title": "Actor Preparation: Stanislavski and Meyerhold",
+        "facilitator": "Mohsina Akhter",
+        "designation": "Actor, Director & Designer",
+        "group": "Khyapate",
+        "description": "Explored approaches to actor preparation through the methodologies and theatrical practices associated with Konstantin Stanislavski and Vsevolod Meyerhold."
+      },
+      {
+        "title": "Improvisation, Storytelling & Characterization",
+        "facilitator": "Mubidur Rahman Sujat",
+        "designation": "Actor & Director",
+        "group": "Khyapate",
+        "description": "Focused on improvisation, storytelling techniques, and the development and exploration of characters through performance."
+      },
+      {
+        "title": "The Actor at the Centre: An Unveiled Inner World; Grotesque in the Light of the Gaze",
+        "facilitator": "Zadid Imtiaz Ahmed",
+        "designation": "Independent Theatre Practitioner",
+        "group": "Khyapate",
+        "description": "Explored the actor's inner world and the relationship between the performer, physical expression, and the audience's gaze, with a focus on the concept of the Grotesque in theatre practice."
+      },
+      {
+        "title": "Pala Natya: Acting Techniques & Construction Strategies",
+        "facilitator": "Palakar Sayik Siddiquee",
+        "designation": "Founder, Ahir Bangla",
+        "group": "Chittagong University Performing Arts Society",
+        "description": "Participated in a workshop focused on the acting techniques and construction strategies of Pala Natya, a traditional Bengali performing art with a history spanning centuries. The workshop offered an opportunity to explore the distinctive performance language and theatrical practices of this indigenous form."
+      }
+    ]
+  },
+  "featuredProjects": {
+    "eyebrow": "Independent Works & Collaborations",
+    "title": "Independent Film & Visual Projects",
+    "intro": "Beyond my formal theatre and film work, I have independently explored filmmaking through a number of short films and narrative-driven music videos, often working with fellow students, campus seniors, and emerging creatives.\n\nThese projects have been developed through independent initiative and collaborative efforts, allowing me to experiment with storytelling, acting, direction, editing, visual composition, and the overall filmmaking process. While these works are largely independent and experimental in nature, they have played an important role in shaping my creative practice and understanding of visual storytelling.\n\nBelow is a selection of projects that represent different stages of my creative journey. The published works are available through Facebook and YouTube, with selected links provided for viewing.",
+    "categories": ["All", "Short Films", "Music Videos", "Dance Videos", "Promotion"],
+    "initialDisplayLimit": 4,
+    "items": [
+      {
+        "id": "shikha-short-film-festival",
+        "title": "Shikha Short Film Festival",
+        "bengaliTitle": "শিক্ষা শর্ট ফিল্ম ফেস্টিভ্যাল",
+        "type": "Promotional Film",
+        "category": "Promotion",
+        "link": "https://www.facebook.com/share/v/1CfhgtYZyf/",
+        "platform": "Facebook",
+        "description": "A promotional film for the Shikha Short Film Festival, presented by CUFS in collaboration with BRAC and YPSA to raise awareness of violence and social issues affecting women.",
+        "year": "2026"
+      },
+      {
+        "id": "opurno",
+        "title": "Opurno",
+        "bengaliTitle": "অপূর্ণ",
+        "type": "Psychological Horror Short-film",
+        "category": "Short Films",
+        "link": "https://youtu.be/t45yOC-ercE?si=5y7uPWLYb-BX1PCA",
+        "platform": "YouTube",
+        "videoId": "t45yOC-ercE",
+        "description": "An eerie, psychological study exploring guilt, fear, and the unraveling of reality within an isolated space.",
+        "year": "Independent"
+      },
+      {
+        "id": "jokhon-nirobe-dure",
+        "title": "Jokhon Nirobe Dure",
+        "bengaliTitle": "যখন নীরবে দূরে",
+        "type": "A Cinematic Musical Film",
+        "category": "Short Films",
+        "link": "https://youtu.be/WlIAGPPl6tw?si=82j15E0J2vLQDTwu",
+        "platform": "YouTube",
+        "videoId": "WlIAGPPl6tw",
+        "description": "A poetic musical short film blending melody and cinematic visual language to tell a story of unspoken longing.",
+        "year": "Independent"
+      },
+      {
+        "id": "8-number-platform",
+        "title": "8 Number Platform",
+        "bengaliTitle": "৮ নম্বর প্ল্যাটফর্ম",
+        "type": "Eid Special Short-film",
+        "category": "Short Films",
+        "link": "https://youtu.be/dHmtOniiOpU?si=0QIjdY_advrnZVEe",
+        "platform": "YouTube",
+        "videoId": "dHmtOniiOpU",
+        "description": "An intimate Eid special drama chronicling chance encounters, emotional farewells, and reunions at a bustling railway platform.",
+        "year": "Special Release"
+      },
+      {
+        "id": "music-video-1",
+        "title": "Narrative Music Video I",
+        "type": "Music Video",
+        "category": "Music Videos",
+        "link": "https://www.facebook.com/share/v/1Dg6ZNTP5r/",
+        "platform": "Facebook",
+        "videoId": null,
+        "description": "A collaborative independent music video balancing mood, visual tone, and contemporary rhythm.",
+        "year": "Visual Project"
+      },
+      {
+        "id": "music-video-2",
+        "title": "Narrative Music Video II",
+        "type": "Music Video",
+        "category": "Music Videos",
+        "link": "https://www.facebook.com/share/v/1Brz1TBJkj/",
+        "platform": "Facebook",
+        "videoId": null,
+        "description": "Story-driven visual music video exploring emotional depth, urban nightscapes, and character relationships.",
+        "year": "Visual Project"
+      },
+      {
+        "id": "music-video-3",
+        "title": "Music Video Collaboration",
+        "type": "Music Video",
+        "category": "Music Videos",
+        "link": "https://youtu.be/x3HSakkwxyA?si=7VYUDWW3MB7IiNUz",
+        "platform": "YouTube",
+        "videoId": "x3HSakkwxyA",
+        "description": "Dynamic music video experimenting with stylized camera movements, rhythm synchronization, and lighting.",
+        "year": "Visual Project"
+      },
+      {
+        "id": "dance-video-1",
+        "title": "Dance Expression I",
+        "type": "Dance Video",
+        "category": "Dance Videos",
+        "link": "https://www.facebook.com/share/v/1A2ZAMVU7D/",
+        "platform": "Facebook",
+        "videoId": null,
+        "description": "Physical movement piece exploring spatial choreography, emotional release, and performance flow.",
+        "year": "Performance"
+      },
+      {
+        "id": "dance-video-2",
+        "title": "Dance Expression II",
+        "type": "Dance Video",
+        "category": "Dance Videos",
+        "link": "https://www.facebook.com/share/v/1CJHFpQDMc/",
+        "platform": "Facebook",
+        "videoId": null,
+        "description": "Choreographic collaboration harmonizing theatrical acting presence with modern expressive dance.",
+        "year": "Performance"
+      },
+      {
+        "id": "dance-video-3",
+        "title": "Dance Expression III",
+        "type": "Dance Video",
+        "category": "Dance Videos",
+        "link": "https://www.facebook.com/share/v/1TcB4dVNH1/",
+        "platform": "Facebook",
+        "videoId": null,
+        "description": "Visual dance performance examining the intersection between the moving human body and the cinematic lens.",
+        "year": "Performance"
+      },
+      {
+        "id": "genvote-bd",
+        "title": "GenVote BD Promotion",
+        "type": "Campaign / Promotional Video",
+        "category": "Promotion",
+        "link": "https://www.facebook.com/share/v/1B31jmtBV3/",
+        "platform": "Facebook",
+        "videoId": null,
+        "description": "Social impact promotional campaign video encouraging democratic consciousness and civic youth engagement.",
+        "year": "Campaign"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Let’s create",
+    "subheading": "something meaningful.",
+    "email": "souravjahanshuvo@gmail.com",
+    "phone": "01731014109",
+    "phoneDisplay": "+880 1731-014109",
+    "whatsappLink": "https://wa.me/8801731014109",
+    "locations": "Dhaka & Chattogram, Bangladesh",
+    "note": "Available for theatre, film, web series, television dramas, telefilms, music videos, TVCs, OVCs, directing collaborations, and creative visual projects."
+  }
+}
