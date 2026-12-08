@@ -24,7 +24,7 @@ export function Navbar() {
           className="font-display text-lg tracking-[0.11em] text-paper transition hover:text-gold"
           onClick={closeMenu}
         >
-          SOURAV <span className="text-gold">JAHAN SHUVO</span>
+          SOURAV JAHAN <span className="text-gold">SHUVO</span>
         </a>
 
         {/* Desktop Nav */}
