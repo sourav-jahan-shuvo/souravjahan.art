@@ -17,7 +17,7 @@ export function Footer({ artist, contact }: FooterProps) {
         </span>
         <div className="flex items-center gap-6">
           <a
-            href={`mailto:${contact.email}`}
+            href={`${contact.whatsappLink}`}
             className="transition-colors hover:text-gold"
           >
             Email
