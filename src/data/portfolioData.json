@@ -126,7 +126,7 @@
       },
       {
         "label": "Eyes",
-        "value": "Black"
+        "value": "Brown"
       },
       {
         "label": "Height",
@@ -253,7 +253,7 @@
         "image": "asset/PhotoCollage_1791484131809.jpg.jpeg",
         "tagline": "Portraying the struggles and inequalities of marginalized lives.",
         "summary": "Performed as Kashem, a beggar living with the loss of one leg, in Batiler Ghorbosoti, a socially conscious production by Angon, University of Chittagong.",
-        "fullDescription": "Written & Directed by Dr. Rahman Nasir Uddin, the play explores the realities of class inequality and social disparity, portraying the struggles, hardships, and everyday lives of people belonging to the lower socioeconomic sections of society. Through its characters and narrative, the production draws attention to the unequal conditions that shape the lives of marginalized communities.\n\nI performed in the 4th, 5th, and 6th shows of the production:\n- 16 March 2023 — Open Stage, University of Chittagong\n- 30 May 2023 — District Shilpakala Academy, Chattogram\n- 23 February 2025 — Open Stage, University of Chittagong\n\nPerforming the character across three different productions gave me the opportunity to further explore physical characterization, vulnerability, and the portrayal of marginalized lives through theatre.",
+        "fullDescription": "Written & Directed by Dr. Rahman Nasir Uddin, the play explores the realities of class inequality and social disparity, portraying the struggles, hardships, and everyday lives of people belonging to the lower socioeconomic sections of society. Through its characters and narrative, the production draws attention to the unequal conditions that shape the lives of marginalized communities.\n\nI performed in the 4th, 5th, and 6th shows of the production:\n- 16 March 2023 — Open Stage, University of Chittagong\n- 30 May 2023 — District Shilpakala Academy, Chattogram\n- 23 February 2025 — Open Stage, University of Chittagong\n\nPerforming the character across three different Shows gave me the opportunity to further explore physical characterization, vulnerability, and the portrayal of marginalized lives through theatre.",
         "shows": [
           {
             "event": "4th Show",
@@ -291,7 +291,7 @@
       "image": "asset/PhotoCollage_1791487497992.jpg",
       "badge": "Govt Grant Feature Film",
       "synopsis": "The film portrays the struggles, aspirations, and journey toward fulfilling the dreams of two children growing up in a coastal community. Through their lives and experiences, the film explores the far-reaching impact of climate change on people and communities across different environments, from coastal regions to urban areas.",
-      "fullDescription": "Worked as an Assistant Director on Hawai Siri (Flying Stair), a feature film supported by a grant from the Government of Bangladesh.\n\nThe film portrays the struggles, aspirations, and journey toward fulfilling the dreams of two children growing up in a coastal community. Through their lives and experiences, the film explores the far-reaching impact of climate change on people and communities across different environments, from coastal regions to urban areas.\n\nThe film is directed by Sumsuddin Ahmed Shiblu, with Uttam Guha as Art Director and Sumon Sarker as Cinematographer. The background score is composed by Ruslan Rehman.\n\nWorking on this project has provided me with the invaluable opportunity to learn directly from experienced and accomplished professionals in the Bangladeshi film industry. The filmmaking process has given me meaningful hands-on experience and a deeper understanding of film direction, production, visual storytelling, and the collaborative nature of cinema.\n\nThis project has been an important milestone in my journey as an aspiring filmmaker.",
+      "fullDescription": "Worked as an Assistant Director on Hawai Siri (Flying Stair), a feature film supported by a grant from the Government of Bangladesh.\n\nWorking on this project has provided me with the invaluable opportunity to learn directly from experienced and accomplished professionals in the Bangladeshi film industry. The filmmaking process has given me meaningful hands-on experience and a deeper understanding of film direction, production, visual storytelling, and the collaborative nature of cinema.\n\nThis project has been an important milestone in my journey as an aspiring filmmaker.",
       "credits": [
         {
           "role": "Director",
@@ -365,17 +365,6 @@
     "categories": ["All", "Short Films", "Music Videos", "Dance Videos", "Promotion"],
     "initialDisplayLimit": 4,
     "items": [
-      {
-        "id": "shikha-short-film-festival",
-        "title": "Shikha Short Film Festival",
-        "bengaliTitle": "শিক্ষা শর্ট ফিল্ম ফেস্টিভ্যাল",
-        "type": "Promotional Film",
-        "category": "Promotion",
-        "link": "https://www.facebook.com/share/v/1CfhgtYZyf/",
-        "platform": "Facebook",
-        "description": "A promotional film for the Shikha Short Film Festival, presented by CUFS in collaboration with BRAC and YPSA to raise awareness of violence and social issues affecting women.",
-        "year": "2026"
-      },
       {
         "id": "opurno",
         "title": "Opurno",
@@ -477,6 +466,18 @@
         "videoId": null,
         "description": "Visual dance performance examining the intersection between the moving human body and the cinematic lens.",
         "year": "Performance"
+      },
+      {
+        "id": "shikha-short-film-festival",
+        "title": "Shikha Short Film Festival",
+        "bengaliTitle": "শিক্ষা শর্ট ফিল্ম ফেস্টিভ্যাল",
+        "type": "Promotional Film",
+        "category": "Promotion",
+        "link": "https://www.facebook.com/share/v/1CfhgtYZyf/",
+        "platform": "Facebook",
+        "videoId": null,
+        "description": "A promotional film for the Shikha Short Film Festival, presented by CUFS in collaboration with BRAC and YPSA to raise awareness of violence and social issues affecting women.",
+        "year": "Independent"
       },
       {
         "id": "genvote-bd",
