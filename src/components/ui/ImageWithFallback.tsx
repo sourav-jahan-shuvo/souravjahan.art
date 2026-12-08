@@ -35,7 +35,7 @@ export function ImageWithFallback({
           src={src}
           alt={alt}
           onError={() => setFailed(true)}
-          className={`relative h-full w-full object-cover transition duration-300 ${className}`}
+          className={` transition duration-300 ${className}`}
         />
       )}
     </div>

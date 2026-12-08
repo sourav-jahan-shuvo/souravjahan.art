@@ -47,7 +47,7 @@ export function FilmExperienceCard({ experience, index }: FilmExperienceCardProp
       <div className={`experience-panel ${open ? "experience-panel-open" : ""}`}>
         <div className="grid gap-8 pb-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:pl-[6.5rem]">
           <div>
-            <div className="image-frame aspect-[16/11]">
+            <div className="image-frame aspect-square">
               <ImageWithFallback
                 src={assetUrl(experience.image)}
                 alt={experience.title}

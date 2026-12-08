@@ -18,7 +18,7 @@ export function TrainingSection({ workshopsAndTraining }: TrainingSectionProps) 
             <SectionLabel number="05" className="text-ink">
               Training
             </SectionLabel>
-            <div className="mt-8 aspect-[9/16] overflow-hidden bg-stone-300">
+            <div className="mt-8 aspect-square overflow-hidden bg-stone-300">
               <ImageWithFallback
                 src={assetUrl(workshopsAndTraining.image)}
                 alt="Acting workshops and training"

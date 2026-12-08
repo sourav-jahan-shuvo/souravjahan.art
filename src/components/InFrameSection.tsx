@@ -54,7 +54,7 @@ export function InFrameSection({ castingProfile }: InFrameSectionProps) {
                 src={assetUrl(portrait.file)}
                 alt={portrait.alt}
                 label={portrait.title}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain"
               />
 
               {/* Bottom Overlay */}

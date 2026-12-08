@@ -49,7 +49,7 @@ export function TheatreCard({ production, index }: TheatreCardProps) {
         className={`experience-panel ${open ? "experience-panel-open" : ""}`}
       >
         <div className="grid gap-8 pb-10 md:grid-cols-[0.85fr_1.15fr] md:gap-12 lg:pl-[6.5rem]">
-          <div className="image-frame aspect-[4/3] md:aspect-[4/5] max-h-[480px]">
+          <div className="image-frame aspect-square max-h-[480px]">
             <ImageWithFallback
               src={assetUrl(production.image)}
               alt={`${production.title} theatre production`}
