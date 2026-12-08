@@ -32,19 +32,19 @@ export function HeroSection({ artist, contact }: HeroSectionProps) {
       {/* Hero Content Shell */}
       <div className="page-shell relative z-10 flex min-h-[calc(100svh-5rem)] flex-col justify-end pb-12 sm:pb-16 pt-16">
         {/* Meta Bar */}
-        <div className="flex items-start justify-between pt-6 text-sm uppercase tracking-[0.24em] text-gold">
+        <div className="flex items-start justify-between pt-6 text-sm uppercase tracking-widest text-gold">
           <span className="inline-flex items-center gap-2">
             {artist.tagline}
           </span>
         </div>
 
         {/* Subtitle */}
-        <p className="mb-4 text-xs font-medium uppercase tracking-[0.3em] text-white/60">
+        <p className="mb-4 text-xs font-medium uppercase tracking-widest text-white/60">
           {artist.subtitle}
         </p>
 
         {/* Artist Name */}
-        <h1 className="max-w-5xl font-display text-[clamp(3.8rem,10.5vw,9.5rem)] leading-[0.82] tracking-[-0.04em] text-white">
+        <h1 className="max-w-5xl font-display text-[clamp(3.2rem,10.5vw,9.5rem)] leading-[0.82] tracking-[-0.04em] text-white">
           SOURAV
           <br />
           <span className="ml-[4vw] italic">JAHAN <span className="text-gold">SHUVO</span></span>
