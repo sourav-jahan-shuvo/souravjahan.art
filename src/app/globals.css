@@ -129,7 +129,7 @@
 
   .experience-title {
     margin-top: 1rem;
-    font-family: "Italiana", serif;
+    font-family: var(--font-sans), serif;
     font-size: clamp(3rem, 5vw, 5.5rem);
     line-height: 0.95;
     letter-spacing: -0.04em;
