@@ -49,7 +49,7 @@ export function ContactSection({ contact }: ContactSectionProps) {
               {contact.locations}
             </p>
             <a
-              href={`mailto:${contact.email}?subject=Portfolio enquiry`}
+              href={`${contact.whatsappLink}`}
               className="group mt-6 flex w-fit items-center gap-4 bg-ink px-6 py-3.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-paper transition-all duration-300 hover:bg-paper hover:text-ink shadow-md"
             >
               <span>Start a conversation</span>
